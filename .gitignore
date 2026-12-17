@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+# Separate ns-2 networking lab, not part of this project
+exp6_flow.tcl

@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#202226"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F4F1"
+textColor = "#202226"
+font = "sans serif"
+
+[client]
+toolbarMode = "viewer"
